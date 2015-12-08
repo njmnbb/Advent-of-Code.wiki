@@ -32,3 +32,11 @@ For example:
 - ```()())``` causes him to enter the basement at character position 5.
 
 What is the position of the character that causes Santa to first enter the basement?
+
+
+***
+
+
+##My Thoughts
+
+As an introduction to this set of coding challenges, Day 1 did its job well. It was a very straightforward problem without too much programming knowledge required to solve it. A simple ```for``` loop and some light parsing was all that I need to do to complete this challenge. I really didn't need to look up any new documentation for this day (although I tried to grab the text straight from the website which gave me a CORS error so I ditched that idea). All in all, Day 1 was a god way to shake off my JavaScript cobwebs and start getting prepared for the challenges in the upcoming days.
