@@ -23,3 +23,11 @@ For example:
 - A present with dimensions ```1x1x10``` requires ```1+1+1+1 = 4``` feet of ribbon to wrap the present plus ```1*1*10 = 10``` feet of ribbon for the bow, for a total of ```14``` feet.
 
 How many total feet of ribbon should they order?
+
+***
+
+##My Thoughts
+
+Day 2 picked things up a bit with a math based problem. Initially I was having problems with the input string itself, as it included non-numeric characters and new lines after every set of dimensions. After far too much time searching for ways to accept new lines in strings I discovered template strings (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/template_strings). How in the world did I live without knowing about template strings? Using these beauties made splitting up strings and concatenation with variables much much easier. After finally getting the input properly placed into my program, I finally got into the meat of the challenge. This challenge essentially wanted you to do some calculations on the right dimension at the right time. To do this I put every length, width, and height values into their own separate arrays and did calculations on them on every loop. All of these areas were added to a total which was used as the final answer.
+
+Day 2 definitely picked up from Day 1, but was still very doable. I liked this type of challenge because it required me to look up some documentation, but the majority of the work was straight logic. 
